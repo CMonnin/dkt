@@ -1,6 +1,6 @@
 # dkt
 
-A weekly to-do list for the terminal, with a CLI and a TUI.
+A weekly docket for the terminal, with a CLI and a TUI.
 
 - Plan one week at a time. Keep everything else in a backlog.
 - At the start of each week, decide what to do with last week's unfinished tasks.
